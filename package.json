@@ -1,0 +1,18 @@
+{
+  "name": "insta-premium",
+  "version": "1.0.0",
+  "description": "Instagram Premium xizmati sayti - foydalanuvchi va admin panel",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "express-session": "^1.18.0",
+    "bcryptjs": "^2.4.3",
+    "uuid": "^9.0.1"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
